@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.cotozakadr.app-mergeDebugResources-77:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User\\AppData\\Local\\Android\\Sdk\\caches\\9.0-milestone-1\\transforms\\7d552ce5da523e3587b89be80adf4b2d\\transformed\\appcompat-1.7.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}
